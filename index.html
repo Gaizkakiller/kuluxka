@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    // Los enlaces a secciones y el selector de español llevan un fragmento.
+    if (!window.location.hash && /^eu(?:-|$)/i.test(navigator.language)) {
+      const basquePage = new URL("./eu/index.html", window.location.href);
+      basquePage.search = window.location.search;
+      window.location.replace(basquePage.href);
+    }
+  </script>
+  <meta name="theme-color" content="#0f231d">
+  <title>Bar Kuluxka en Santutxu, Bilbao | Carta y horarios</title>
+  <meta name="description" content="Consulta la carta, los horarios y el teléfono del bar Kuluxka en Santutxu, Bilbao. Rabas para el vermú, raciones, cócteles, sándwiches y tortillas por encargo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Jost:wght@300;500&amp;display=swap">
+  <link rel="stylesheet" href="./assets/css/estilos.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BarOrPub",
+      "name": "Kuluxka",
+      "telephone": "+34944124743",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Karmelo Kalea, 5",
+        "postalCode": "48004",
+        "addressLocality": "Bilbao",
+        "addressRegion": "Bizkaia",
+        "addressCountry": "ES"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+          "opens": "09:30",
+          "closes": "23:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Friday",
+          "opens": "09:30",
+          "closes": "00:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Saturday", "Sunday"],
+          "opens": "10:30",
+          "closes": "00:00"
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#inicio">Saltar al contenido</a>
+
+  <nav class="nav" aria-label="Navegación principal">
+    <a class="brand" href="#inicio">Kuluxka</a>
+    <div class="nav-links">
+      <a href="#carta">La carta</a>
+      <a href="#menus">Menús</a>
+    </div>
+    <div class="nav-links nav-links-end">
+      <a href="./eu/index.html" lang="eu" hreflang="eu">Euskara</a>
+      <a class="contact" href="#contacto">Contacto</a>
+    </div>
+  </nav>
+
+  <main id="inicio" tabindex="-1">
+    <header class="hero">
+      <div class="logo">
+        <img src="./assets/img/logo-kuluxka.png" width="540" height="1062" alt="Logotipo de Kuluxka">
+      </div>
+      <p class="eyebrow">Kuluxka · Cocina y momentos</p>
+      <h1>¡Bienvenidos a Kuluxka!</h1>
+      <p class="lead">Somos el bar de toda la vida del barrio, un espacio con las puertas abiertas de par en par para cuadrillas, familias y cualquiera que busque buena conversación, buen humor y, por supuesto, comer de escándalo.</p>
+      <a class="button" href="#carta">Descubrir la carta</a>
+    </header>
+
+    <section class="section" id="carta" aria-labelledby="titulo-carta">
+      <header class="section-heading">
+        <p class="eyebrow">Nuestra propuesta</p>
+        <h2 id="titulo-carta">Una carta para disfrutar</h2>
+        <p>Sabores, brindis y pequeños caprichos. Abre cada carta para consultar los platos y los precios.</p>
+      </header>
+
+      <div class="cards">
+        <article class="dish">
+          <a class="dish-link" href="./assets/img/carta/raciones.jpg">
+            <img class="menu-image" src="./assets/img/carta/raciones.jpg" width="864" height="1152" loading="lazy" decoding="async" alt="">
+            <h3>Raciones</h3>
+          </a>
+          <p>Rabas, croquetas artesanas, nachos, patatas, quesos e ibéricos para compartir.</p>
+        </article>
+
+        <article class="dish">
+          <a class="dish-link" href="./assets/img/carta/bebidas.jpg">
+            <img class="menu-image" src="./assets/img/carta/bebidas.jpg" width="896" height="1199" loading="lazy" decoding="async" alt="">
+            <h3>Bebidas</h3>
+          </a>
+          <p>Cócteles de la casa, rones, gin-tonics, whiskies y vodkas.</p>
+        </article>
+
+        <article class="dish">
+          <a class="dish-link" href="./assets/img/carta/sandwiches-y-tortillas.jpg">
+            <img class="menu-image" src="./assets/img/carta/sandwiches-y-tortillas.jpg" width="864" height="1152" loading="lazy" decoding="async" alt="">
+            <h3>Sándwiches y tortillas</h3>
+          </a>
+          <p>Sándwiches mixtos, vegetales y de pollo, y tortillas de patata enteras por encargo.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section menus" id="menus" aria-labelledby="titulo-menus">
+      <header class="section-heading">
+        <p class="eyebrow">Para cada ocasión</p>
+        <h2 id="titulo-menus">Nuestros menús</h2>
+        <p>Tres generaciones siendo tu casa en el corazón de Santutxu desde 1987.</p>
+      </header>
+
+      <ul class="menu-list">
+        <li>
+          <h3>Rabas para el vermú</h3>
+          <p>Crujientes, calentitas y al punto. Los sábados, domingos y festivos nos ponemos el delantal para preparar nuestra gran especialidad.</p>
+        </li>
+        <li>
+          <h3>Raciones para compartir</h3>
+          <p>Ibéricos, tablas de quesos seleccionados y nachos brutales.</p>
+        </li>
+        <li>
+          <h3>Sándwiches y bocados</h3>
+          <p>La opción perfecta para una cena informal o un antojo rápido.</p>
+        </li>
+      </ul>
+    </section>
+
+    <div class="quote">
+      <blockquote>
+        <p>“Los mejores momentos siempre encuentran su sitio alrededor de una mesa.”</p>
+      </blockquote>
+      <p class="eyebrow">Te esperamos en Kuluxka</p>
+    </div>
+  </main>
+
+  <footer class="footer" id="contacto">
+    <h2 class="footer-brand">Kuluxka</h2>
+    <dl class="details">
+      <div>
+        <dt>Dirección</dt>
+        <dd>
+          <address>Karmelo Kalea, 5<br>48004 Bilbo, Bizkaia</address>
+          ¡En pleno corazón de Santutxu!
+        </dd>
+      </div>
+      <div>
+        <dt>Horario</dt>
+        <dd>
+          Lunes a jueves: 09:30–23:00<br>
+          Viernes: 09:30–00:00<br>
+          Sábados: 10:30–00:00<br>
+          Domingos y festivos: 10:30–00:00
+        </dd>
+      </div>
+      <div>
+        <dt>Reservas</dt>
+        <dd><a href="tel:+34944124743">944 12 47 43</a></dd>
+      </div>
+    </dl>
+    <p class="copyright">© Kuluxka · Todos los derechos reservados</p>
+  </footer>
+</body>
+</html>

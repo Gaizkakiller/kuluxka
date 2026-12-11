@@ -1,0 +1,10 @@
+# Archivos del sistema
+.DS_Store
+Desktop.ini
+Thumbs.db
+
+# Archivos temporales y copias del editor
+*.log
+*.tmp
+*.swp
+*~
