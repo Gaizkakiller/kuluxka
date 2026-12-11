@@ -5,7 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0f231d">
   <title>Kuluxka taberna Santutxun, Bilbon | Karta eta ordutegia</title>
-  <meta name="description" content="Ezagutu Bilboko Santutxu auzoko Kuluxka tabernaren karta, ordutegia eta telefonoa. Rabak, errazioak, koktelak, sandwichak eta patata-tortillak enkarguz.">
+  <meta name="description" content="Ikusi Bilboko Santutxuko Kuluxka tabernaren karta eta prezioak: errazioak, sandwichak, eskaerazko tortillak eta koktelak. Ordutegia eta kontaktua.">
+  <link rel="canonical" href="https://kuluxkabar.com/eu/">
+  <link rel="alternate" hreflang="es" href="https://kuluxkabar.com/">
+  <link rel="alternate" hreflang="eu" href="https://kuluxkabar.com/eu/">
   <link rel="icon" type="image/png" sizes="64x64" href="../assets/img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,6 +21,7 @@
       "name": "Kuluxka",
       "telephone": "+34944124743",
       "email": "contacto@kuluxkabar.com",
+      "menu": "https://kuluxkabar.com/eu/#karta",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Karmelo Kalea, 5",
@@ -59,7 +63,7 @@
       <a href="#menuak">Menuak</a>
     </div>
     <div class="nav-links nav-links-end">
-      <a href="../index.html#inicio" lang="es" hreflang="es">Español</a>
+      <a href="../#inicio" lang="es" hreflang="es">Español</a>
       <a class="contact" href="#kontaktua">Kontaktua</a>
     </div>
   </nav>
@@ -75,38 +79,58 @@
       <a class="button" href="#karta">Karta ezagutu</a>
     </header>
 
-    <section class="section" id="karta" aria-labelledby="kartaren-izenburua">
+    <section class="section menu-overview" id="karta" aria-labelledby="kartaren-izenburua">
       <header class="section-heading">
-        <p class="eyebrow">Gure proposamena</p>
-        <h2 id="kartaren-izenburua">Gozatzeko karta bat</h2>
-        <p>Zaporeak, topak eta apeta txikiak. Ireki kartaren irudiak platerak eta prezioak ikusteko. Edarien karta gaztelaniaz dago.</p>
+        <h2 id="kartaren-izenburua">Kuluxkaren karta</h2>
       </header>
 
-      <div class="cards">
-        <article class="dish">
-          <a class="dish-link" href="../assets/img/carta/eu/errazioak.jpg">
-            <img class="menu-image" src="../assets/img/carta/eu/errazioak.jpg" width="864" height="1152" loading="lazy" decoding="async" alt="">
-            <h3>Errazioak</h3>
-          </a>
-          <p>Partekatzeko rabak, etxeko kroketak, nachoak, patatak, gaztak eta iberikoak.</p>
-        </article>
+      <nav class="menu-shortcuts" aria-label="Kartetarako sarbide zuzena">
+        <a href="./errazioak/">Errazioak</a>
+        <a href="./sandwichak-eta-tortillak/">Sandwichak eta tortillak</a>
+        <a href="./edariak/">Edariak</a>
+      </nav>
 
-        <article class="dish">
-          <a class="dish-link" href="../assets/img/carta/bebidas.jpg" hreflang="es">
-            <img class="menu-image" src="../assets/img/carta/bebidas.jpg" width="896" height="1199" loading="lazy" decoding="async" alt="">
-            <h3>Edariak</h3>
+      <ul class="menu-links">
+        <li>
+          <a class="menu-preview-link" href="./errazioak/">
+            <span class="menu-link-copy">
+              <span class="menu-link-title">Errazioak</span>
+              Rabak, etxeko kroketak, natxoak eta iberikoak.
+            </span>
+            <img class="menu-link-photo" src="../assets/img/carta/miniaturas/errazioak.jpg"
+                 srcset="../assets/img/carta/miniaturas/errazioak.jpg 480w, ../assets/img/carta/eu/errazioak.jpg 864w"
+                 sizes="(max-width: 584px) calc(100vw - 46px), (max-width: 670px) 538px, (max-width: 1080px) 420px, 396px"
+                 width="480" height="640" loading="lazy" decoding="async" alt="">
           </a>
-          <p>Etxeko koktelak, ronak, gin-tonicak, whiskyak eta vodkak.</p>
-        </article>
-
-        <article class="dish">
-          <a class="dish-link" href="../assets/img/carta/eu/sandwichak-eta-tortillak.jpg">
-            <img class="menu-image" src="../assets/img/carta/eu/sandwichak-eta-tortillak.jpg" width="864" height="1152" loading="lazy" decoding="async" alt="">
-            <h3>Sandwichak eta tortillak</h3>
+          <a class="menu-preview-zoom" href="../assets/img/carta/eu/errazioak.jpg" aria-label="Errazioen kartaren irudia handitu">Irudia handitu</a>
+        </li>
+        <li>
+          <a class="menu-preview-link" href="./sandwichak-eta-tortillak/">
+            <span class="menu-link-copy">
+              <span class="menu-link-title">Sandwichak eta tortillak</span>
+              Sandwichak eta patata-tortilla osoak eskaeraz.
+            </span>
+            <img class="menu-link-photo" src="../assets/img/carta/miniaturas/sandwichak-eta-tortillak.jpg"
+                 srcset="../assets/img/carta/miniaturas/sandwichak-eta-tortillak.jpg 480w, ../assets/img/carta/eu/sandwichak-eta-tortillak.jpg 864w"
+                 sizes="(max-width: 584px) calc(100vw - 46px), (max-width: 670px) 538px, (max-width: 1080px) 420px, 396px"
+                 width="480" height="640" loading="lazy" decoding="async" alt="">
           </a>
-          <p>Sandwich mistoak, begetalak eta oilaskozkoak, eta patata-tortilla osoak enkarguz.</p>
-        </article>
-      </div>
+          <a class="menu-preview-zoom" href="../assets/img/carta/eu/sandwichak-eta-tortillak.jpg" aria-label="Sandwichen eta tortillen kartaren irudia handitu">Irudia handitu</a>
+        </li>
+        <li>
+          <a class="menu-preview-link" href="./edariak/">
+            <span class="menu-link-copy">
+              <span class="menu-link-title">Edariak</span>
+              Koktelak, ronak, gin-tonikak, whiskyak eta vodkak.
+            </span>
+            <img class="menu-link-photo" src="../assets/img/carta/miniaturas/bebidas.jpg"
+                 srcset="../assets/img/carta/miniaturas/bebidas.jpg 480w, ../assets/img/carta/bebidas.jpg 896w"
+                 sizes="(max-width: 584px) calc(100vw - 46px), (max-width: 670px) 538px, (max-width: 1080px) 420px, 396px"
+                 width="480" height="642" loading="lazy" decoding="async" alt="">
+          </a>
+          <a class="menu-preview-zoom" href="../assets/img/carta/bebidas.jpg" aria-label="Edarien kartaren irudia handitu (gaztelaniaz)">Irudia handitu</a>
+        </li>
+      </ul>
     </section>
 
     <section class="section menus" id="menuak" aria-labelledby="menuen-izenburua">

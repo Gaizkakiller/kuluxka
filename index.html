@@ -6,14 +6,17 @@
   <script>
     // Los enlaces a secciones y el selector de español llevan un fragmento.
     if (!window.location.hash && /^eu(?:-|$)/i.test(navigator.language)) {
-      const basquePage = new URL("./eu/index.html", window.location.href);
+      const basquePage = new URL("./eu/", window.location.href);
       basquePage.search = window.location.search;
       window.location.replace(basquePage.href);
     }
   </script>
   <meta name="theme-color" content="#0f231d">
   <title>Bar Kuluxka en Santutxu, Bilbao | Carta y horarios</title>
-  <meta name="description" content="Consulta la carta, los horarios y el teléfono del bar Kuluxka en Santutxu, Bilbao. Rabas para el vermú, raciones, cócteles, sándwiches y tortillas por encargo.">
+  <meta name="description" content="Consulta la carta y los precios del bar Kuluxka en Santutxu, Bilbao: raciones, sándwiches, tortillas por encargo y cócteles. Horarios y contacto.">
+  <link rel="canonical" href="https://kuluxkabar.com/">
+  <link rel="alternate" hreflang="es" href="https://kuluxkabar.com/">
+  <link rel="alternate" hreflang="eu" href="https://kuluxkabar.com/eu/">
   <link rel="icon" type="image/png" sizes="64x64" href="./assets/img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,6 +29,7 @@
       "name": "Kuluxka",
       "telephone": "+34944124743",
       "email": "contacto@kuluxkabar.com",
+      "menu": "https://kuluxkabar.com/#carta",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Karmelo Kalea, 5",
@@ -67,7 +71,7 @@
       <a href="#menus">Menús</a>
     </div>
     <div class="nav-links nav-links-end">
-      <a href="./eu/index.html" lang="eu" hreflang="eu">Euskara</a>
+      <a href="./eu/" lang="eu" hreflang="eu">Euskara</a>
       <a class="contact" href="#contacto">Contacto</a>
     </div>
   </nav>
@@ -83,38 +87,58 @@
       <a class="button" href="#carta">Descubrir la carta</a>
     </header>
 
-    <section class="section" id="carta" aria-labelledby="titulo-carta">
+    <section class="section menu-overview" id="carta" aria-labelledby="titulo-carta">
       <header class="section-heading">
-        <p class="eyebrow">Nuestra propuesta</p>
-        <h2 id="titulo-carta">Una carta para disfrutar</h2>
-        <p>Sabores, brindis y pequeños caprichos. Abre cada carta para consultar los platos y los precios.</p>
+        <h2 id="titulo-carta">La carta de Kuluxka</h2>
       </header>
 
-      <div class="cards">
-        <article class="dish">
-          <a class="dish-link" href="./assets/img/carta/raciones.jpg">
-            <img class="menu-image" src="./assets/img/carta/raciones.jpg" width="864" height="1152" loading="lazy" decoding="async" alt="">
-            <h3>Raciones</h3>
-          </a>
-          <p>Rabas, croquetas artesanas, nachos, patatas, quesos e ibéricos para compartir.</p>
-        </article>
+      <nav class="menu-shortcuts" aria-label="Acceso directo a las cartas">
+        <a href="./raciones/">Raciones</a>
+        <a href="./sandwiches-y-tortillas/">Sándwiches y tortillas</a>
+        <a href="./bebidas/">Bebidas</a>
+      </nav>
 
-        <article class="dish">
-          <a class="dish-link" href="./assets/img/carta/bebidas.jpg">
-            <img class="menu-image" src="./assets/img/carta/bebidas.jpg" width="896" height="1199" loading="lazy" decoding="async" alt="">
-            <h3>Bebidas</h3>
+      <ul class="menu-links">
+        <li>
+          <a class="menu-preview-link" href="./raciones/">
+            <span class="menu-link-copy">
+              <span class="menu-link-title">Raciones</span>
+              Rabas, croquetas artesanas, nachos e ibéricos.
+            </span>
+            <img class="menu-link-photo" src="./assets/img/carta/miniaturas/raciones.jpg"
+                 srcset="./assets/img/carta/miniaturas/raciones.jpg 480w, ./assets/img/carta/raciones.jpg 864w"
+                 sizes="(max-width: 584px) calc(100vw - 46px), (max-width: 670px) 538px, (max-width: 1080px) 420px, 396px"
+                 width="480" height="640" loading="lazy" decoding="async" alt="">
           </a>
-          <p>Cócteles de la casa, rones, gin-tonics, whiskies y vodkas.</p>
-        </article>
-
-        <article class="dish">
-          <a class="dish-link" href="./assets/img/carta/sandwiches-y-tortillas.jpg">
-            <img class="menu-image" src="./assets/img/carta/sandwiches-y-tortillas.jpg" width="864" height="1152" loading="lazy" decoding="async" alt="">
-            <h3>Sándwiches y tortillas</h3>
+          <a class="menu-preview-zoom" href="./assets/img/carta/raciones.jpg" aria-label="Ampliar la foto de la carta de raciones">Ampliar foto</a>
+        </li>
+        <li>
+          <a class="menu-preview-link" href="./sandwiches-y-tortillas/">
+            <span class="menu-link-copy">
+              <span class="menu-link-title">Sándwiches y tortillas</span>
+              Sándwiches y tortillas de patata por encargo.
+            </span>
+            <img class="menu-link-photo" src="./assets/img/carta/miniaturas/sandwiches-y-tortillas.jpg"
+                 srcset="./assets/img/carta/miniaturas/sandwiches-y-tortillas.jpg 480w, ./assets/img/carta/sandwiches-y-tortillas.jpg 864w"
+                 sizes="(max-width: 584px) calc(100vw - 46px), (max-width: 670px) 538px, (max-width: 1080px) 420px, 396px"
+                 width="480" height="640" loading="lazy" decoding="async" alt="">
           </a>
-          <p>Sándwiches mixtos, vegetales y de pollo, y tortillas de patata enteras por encargo.</p>
-        </article>
-      </div>
+          <a class="menu-preview-zoom" href="./assets/img/carta/sandwiches-y-tortillas.jpg" aria-label="Ampliar la foto de la carta de sándwiches y tortillas">Ampliar foto</a>
+        </li>
+        <li>
+          <a class="menu-preview-link" href="./bebidas/">
+            <span class="menu-link-copy">
+              <span class="menu-link-title">Bebidas</span>
+              Cócteles, rones, gin-tonics, whiskies y vodkas.
+            </span>
+            <img class="menu-link-photo" src="./assets/img/carta/miniaturas/bebidas.jpg"
+                 srcset="./assets/img/carta/miniaturas/bebidas.jpg 480w, ./assets/img/carta/bebidas.jpg 896w"
+                 sizes="(max-width: 584px) calc(100vw - 46px), (max-width: 670px) 538px, (max-width: 1080px) 420px, 396px"
+                 width="480" height="642" loading="lazy" decoding="async" alt="">
+          </a>
+          <a class="menu-preview-zoom" href="./assets/img/carta/bebidas.jpg" aria-label="Ampliar la foto de la carta de bebidas">Ampliar foto</a>
+        </li>
+      </ul>
     </section>
 
     <section class="section menus" id="menus" aria-labelledby="titulo-menus">
